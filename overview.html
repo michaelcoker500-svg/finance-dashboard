@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Finance - Overview</title>
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+
+        <!-- LEFT SIDEBAR NAVIGATION -->
+        <nav>
+            <div>
+                <div class="logo">finance</div>
+                <ul>
+                    <li><a href="Overview.html" class="active"> Overview</a></li>
+                    <li><a href="Transactions.html">↕ Transactions</a></li>
+                    <li><a href="Budgets.html"> Budgets</a></li>
+                    <li><a href="Pots.html"> Pots</a></li>
+                    <li><a href="RecurringBills.html">🗒 Recurring Bills</a></li>
+                </ul>
+            </div>
+            <div class="minimize">◀ Minimize Menu</div>
+        </nav>
+
+        <!-- MAIN CONTENT -->
+        <main>
+            <h1>Overview</h1>
+
+            <!-- TOP SUMMARY CARDS -->
+            <div class="summary-cards">
+
+                <div class="card dark">
+                    <p class="label">Current Balance</p>
+                    <p class="amount">$4,836.00</p>
+                </div>
+
+                <div class="card">
+                    <p class="label">Income</p>
+                    <p class="amount">$3,814.25</p>
+                </div>
+
+                <div class="card">
+                    <p class="label">Expenses</p>
+                    <p class="amount">$1,700.50</p>
+                </div>
+
+            </div>
+
+            <!-- TWO COLUMN LAYOUT -->
+            <div class="two-columns">
+
+                <!-- LEFT COLUMN -->
+                <div class="column-left">
+
+                    <!-- POTS SECTION -->
+                    <div class="section-box">
+                        <div class="section-header">
+                            <h2>Pots</h2>
+                            <a href="Pots.html" class="see-details">See Details ▶</a>
+                        </div>
+
+                        <div class="pots-content">
+                            <div class="pots-total">
+                                <p class="total-label">Total Saved</p>
+                                <p class="total-amount">$850</p>
+                            </div>
+
+                            <div class="pots-grid">
+                                <div class="pot-item">
+                                    <p class="pot-name">Savings</p>
+                                    <p class="pot-value">$159</p>
+                                </div>
+                                <div class="pot-item">
+                                    <p class="pot-name">Gift</p>
+                                    <p class="pot-value">$40</p>
+                                </div>
+                                <div class="pot-item">
+                                    <p class="pot-name">Concert Ticket</p>
+                                    <p class="pot-value">$110</p>
+                                </div>
+                                <div class="pot-item">
+                                    <p class="pot-name">New Laptop</p>
+                                    <p class="pot-value">$10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TRANSACTIONS SECTION -->
+                    <div class="section-box">
+                        <div class="section-header">
+                            <h2>Transactions</h2>
+                            <a href="Transactions.html" class="see-details">View All ▶</a>
+                        </div>
+
+                        <div class="transaction-item">
+                            <div class="transaction-avatar" style="background-color: #c9a87c;">E</div>
+                            <p class="transaction-name">Emma Richardson</p>
+                            <div class="transaction-right">
+                                <p class="transaction-amount positive">+$75.50</p>
+                                <p class="transaction-date">19 Aug 2024</p>
+                            </div>
+                        </div>
+
+                        <div class="transaction-item">
+                            <div class="transaction-avatar" style="background-color: #8b5e3c;">S</div>
+                            <p class="transaction-name">Savory Bites Bistro</p>
+                            <div class="transaction-right">
+                                <p class="transaction-amount negative">-$55.50</p>
+                                <p class="transaction-date">19 Aug 2024</p>
+                            </div>
+                        </div>
+
+                        <div class="transaction-item">
+                            <div class="transaction-avatar" style="background-color: #6b8fa8;">D</div>
+                            <p class="transaction-name">Daniel Carter</p>
+                            <div class="transaction-right">
+                                <p class="transaction-amount negative">-$42.30</p>
+                                <p class="transaction-date">18 Aug 2024</p>
+                            </div>
+                        </div>
+
+                        <div class="transaction-item">
+                            <div class="transaction-avatar" style="background-color: #7a9e7e;">S</div>
+                            <p class="transaction-name">Sun Park</p>
+                            <div class="transaction-right">
+                                <p class="transaction-amount positive">+$120.00</p>
+                                <p class="transaction-date">17 Aug 2024</p>
+                            </div>
+                        </div>
+
+                        <div class="transaction-item">
+                            <div class="transaction-avatar" style="background-color: #d4a843;">U</div>
+                            <p class="transaction-name">Urban Services Hub</p>
+                            <div class="transaction-right">
+                                <p class="transaction-amount negative">-$65.00</p>
+                                <p class="transaction-date">17 Aug 2024</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="column-right">
+
+                    <!-- BUDGETS SECTION -->
+                    <div class="section-box">
+                        <div class="section-header">
+                            <h2>Budgets</h2>
+                            <a href="Budgets.html" class="see-details">See Details ▶</a>
+                        </div>
+
+                        <div class="budget-content">
+                            <svg class="donut-chart" viewBox="0 0 140 140">
+                                <circle cx="70" cy="70" r="55" fill="none" stroke="#f0eeea" stroke-width="20"/>
+                                <circle cx="70" cy="70" r="55" fill="none" stroke="#5bbfb5" stroke-width="20"
+                                    stroke-dasharray="100 246" stroke-dashoffset="0" transform="rotate(-90 70 70)"/>
+                                <circle cx="70" cy="70" r="55" fill="none" stroke="#e8a87c" stroke-width="20"
+                                    stroke-dasharray="50 296" stroke-dashoffset="-100" transform="rotate(-90 70 70)"/>
+                                <circle cx="70" cy="70" r="55" fill="none" stroke="#4a4e69" stroke-width="20"
+                                    stroke-dasharray="40 306" stroke-dashoffset="-150" transform="rotate(-90 70 70)"/>
+                                <circle cx="70" cy="70" r="55" fill="none" stroke="#7ec8c8" stroke-width="20"
+                                    stroke-dasharray="56 290" stroke-dashoffset="-190" transform="rotate(-90 70 70)"/>
+                                <text x="70" y="65" text-anchor="middle" font-size="16" font-weight="bold" fill="#1c1c1c">$338</text>
+                                <text x="70" y="82" text-anchor="middle" font-size="9" fill="#888888">of $975 limit</text>
+                            </svg>
+
+                            <div class="budget-legend">
+                                <div class="legend-item">
+                                    <div class="legend-dot" style="background-color: #5bbfb5;"></div>
+                                    <div>
+                                        <p class="legend-label">Entertainment</p>
+                                        <p class="legend-amount">$50.00</p>
+                                    </div>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot" style="background-color: #e8a87c;"></div>
+                                    <div>
+                                        <p class="legend-label">Bills</p>
+                                        <p class="legend-amount">$750.00</p>
+                                    </div>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot" style="background-color: #4a4e69;"></div>
+                                    <div>
+                                        <p class="legend-label">Dining Out</p>
+                                        <p class="legend-amount">$75.00</p>
+                                    </div>
+                                </div>
+                                <div class="legend-item">
+                                    <div class="legend-dot" style="background-color: #7ec8c8;"></div>
+                                    <div>
+                                        <p class="legend-label">Personal Care</p>
+                                        <p class="legend-amount">$100.00</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RECURRING BILLS SECTION -->
+                    <div class="section-box">
+                        <div class="section-header">
+                            <h2>Recurring Bills</h2>
+                            <a href="RecurringBills.html" class="see-details">See Details ▶</a>
+                        </div>
+
+                        <div class="bill-item">
+                            <p class="bill-label">Paid Bills</p>
+                            <p class="bill-amount">$190.00</p>
+                        </div>
+
+                        <div class="bill-item orange">
+                            <p class="bill-label">Total Upcoming</p>
+                            <p class="bill-amount">$194.98</p>
+                        </div>
+
+                        <div class="bill-item blue">
+                            <p class="bill-label">Due Soon</p>
+                            <p class="bill-amount">$59.98</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </main>
+
+    </body>
+</html>
